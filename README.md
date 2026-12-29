@@ -65,6 +65,7 @@
 | **Rasa** | [<img src="https://img.shields.io/github/stars/RasaHQ/rasa?style=social&color=white" alt="Rasa Stars" />](https://github.com/RasaHQ/rasa/stargazers) | **[RasaHQ/rasa](https://github.com/RasaHQ/rasa)** | Enterprise machine learning framework for building contextual, transactional chatbots and voice assistants. |
 | **Botpress** | [<img src="https://img.shields.io/github/stars/botpress/botpress?style=social&color=white" alt="Botpress Stars" />](https://github.com/botpress/botpress/stargazers) | **[botpress/botpress](https://github.com/botpress/botpress)** | Developer platform for creating, deploying, and managing generative AI shopping chatbots. |
 | **Typebot** | [<img src="https://img.shields.io/github/stars/typebot/typebot?style=social&color=white" alt="Typebot Stars" />](https://github.com/typebot/typebot/stargazers) | **[typebot/typebot](https://github.com/typebot/typebot)** | Conversational form builder embeddable into web apps for lead qualification, checkout, and survey flows. |
+| **whatsapp-chatbot** | [<img src="https://img.shields.io/github/stars/bibinprathap/whatsapp-chatbot?style=social&color=white" alt="whatsapp-chatbot Stars" />](https://github.com/bibinprathap/whatsapp-chatbot/stargazers) | **[bibinprathap/whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot)** | Node.js WhatsApp ordering example with SQLite carts, numbered menus and optional OpenAI order extraction via an unofficial Baileys connection. |
 
 ---
 
